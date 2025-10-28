@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pinory サポート</title>
+  <meta name="description" content="Pinory (ピノリー) - 位置情報で思い出を残すSNS｜サポート・お問い合わせ" />
+  <style>
+    :root{
+      --bg:#0a0a0a;
+      --card:#0f0f0f;
+      --muted:#9aa0a6;
+      --accent:#2dd4bf;
+      --text:#ffffff;
+      --container:1000px;
+      font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#050505 0%, #0b0b0b 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px 16px;
+      display:flex;
+      justify-content:center;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--container);
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:28px;
+    }
+    .icon{
+      width:72px;
+      height:72px;
+      border-radius:16px;
+      overflow:hidden;
+      background:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex:0 0 72px;
+    }
+    .icon img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    main{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:24px;
+      align-items:start;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04);
+      border-radius:12px;
+      padding:20px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.5);
+    }
+    h2{margin:0 0 10px;font-size:18px}
+    section + section{margin-top:16px}
+    a.link{
+      color:var(--accent);
+      text-decoration:none;
+    }
+    .muted{color:var(--muted);font-size:14px}
+    .btn{
+      display:inline-block;
+      background:var(--accent);
+      color:#020617;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      margin-top:8px;
+    }
+    ul{margin:8px 0 0 18px;padding:0;color:var(--muted)}
+    .right{
+      position:sticky;
+      top:24px;
+      align-self:start;
+    }
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:920px){
+      main{grid-template-columns:1fr; }
+      .right{position:relative;top:auto}
+    }
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="icon">
+        <img src="source/icon.png" alt="Pinory icon" />
+      </div>
+      <div>
+        <h1>Pinory サポート</h1>
+        <p class="lead">位置情報で思い出を残す SNS — トラブルやご要望はこちらから</p>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <div class="card">
+          <h2>よくある質問（FAQ）</h2>
+
+          <section>
+            <strong>Q1. ログインできません。</strong>
+            <p class="muted">A. 本アプリは Google アカウントによるサインインを使用しています。端末で使用中の Google アカウントでサインインしているか、ご確認ください。Google の認証画面で問題が出る場合は、端末の再起動や Google アカウントの再追加をお試しください。</p>
+          </section>
+
+          <section>
+            <strong>Q2. 位置情報が取得できない／投稿した位置が変わる</strong>
+            <p class="muted">A. 端末の位置情報許可を「この App の使用中のみ許可」に設定してください。投稿開始時の位置を固定したい場合は、投稿開始直後に表示される位置確認画面で「確定」してください。</p>
+          </section>
+
+          <section>
+            <strong>Q3. 画像がアップロードできない／表示されない</strong>
+            <p class="muted">A. 画像サイズやネットワーク状況を確認してください。キャッシュが原因の場合はアプリの再起動で改善することがあります。問題が続く場合は、下記連絡先にスクリーンショットと状況をお知らせください。</p>
+          </section>
+
+          <!-- <section>
+            <strong>Q4. アカウントを削除したい</strong>
+            <p class="muted">A. アプリの設定画面からアカウント削除を行ってください。削除により投稿データは復元できなくなります。ログインできないなどの理由で削除操作が行えない場合は、下記のサポートへご連絡ください。</p>
+          </section> -->
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>不具合の報告・お問い合わせ</h2>
+          <p class="muted">問題の内容（できるだけ詳しく）、利用中の端末（例：iPhone 14, iOS 17.0）、アプリのバージョン、発生手順をお知らせください。スクリーンショットやログがあると対応が早くなります。</p>
+
+          <ul>
+            <li>メール： <a class="link" href="mailto:pinory.app@gmail.com">pinory.app@gmail.com</a></li>
+            <li>件名例：<span class="mono">[Pinory] 不具合の報告・お問い合わせ</span></li>
+          </ul>
+
+          <a class="btn" href="mailto:pinory.app@gmail.com?subject=[Pinory]%20Support%20Request">メールで問い合わせる</a>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>動作環境</h2>
+          <ul>
+            <li>対応端末：iPhone（iPad非対応）</li>
+            <li>対応OS：iOS 17.0 以上（リリース時の最低要件に合わせて調整してください）</li>
+            <li>必要な権限：位置情報（投稿時のみ） / カメラ（撮影時） / 写真ライブラリ（選択時）</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>利用規約・プライバシー</h2>
+          <p class="muted">下記リンクからご確認ください。</p>
+          <p style="margin-top:8px">
+            <a class="link" href="https://pinory.github.io/Pinory_Terms/">利用規約（Terms of Service）</a><br/>
+            <a class="link" href="https://pinory.github.io/Pinory_Privacy_Policy/">プライバシーポリシー（Privacy Policy）</a>
+          </p>
+        </div>
+      </div>
+
+      <aside class="right">
+        <div class="card">
+          <h2>リリース情報</h2>
+          <p class="muted">アプリ名：<strong>Pinory</strong></p>
+          <p class="muted">開発者：<strong>荒川 歩夢</strong></p>
+          <p class="muted">サポート：<a class="link" href="mailto:pinory.app@gmail.com">pinory.app@gmail.com</a></p>
+          <p class="muted" style="margin-top:10px">ダウンロード・トラブル時は上記メールにアプリのバージョンと端末情報を添えてご連絡ください。</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>トラブルシューティング</h2>
+          <ol class="muted" style="margin:0 0 0 18px">
+            <li>アプリを再起動する</li>
+            <li>端末を再起動する</li>
+            <li>ネットワーク（Wi-Fi / モバイルデータ）を切替える</li>
+            <li>最新バージョンにアップデートする</li>
+          </ol>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>開発・運営</h2>
+          <p class="muted">個人開発：荒川 歩夢</p>
+          <p class="muted">Mail：<a class="link" href="pinory.app@gmail.com">pinory.app@gmail.com</a></p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year">2025</span> Pinory — All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // 年表示
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
